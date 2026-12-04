@@ -1,0 +1,10 @@
+HƯỚNG DẪN ĐƯA WEBSITE LÊN GITHUB PAGES
+
+1. Giải nén ZIP này.
+2. Tải TOÀN BỘ nội dung bên trong (index.html, _next, images, music và .nojekyll) lên thư mục gốc của repository GitHub. Không tải nguyên thư mục hpbd Kim ngan lồng bên trong.
+3. Vào Settings > Pages.
+4. Ở Build and deployment, chọn Deploy from a branch.
+5. Chọn branch main và folder /(root), sau đó Save.
+6. Chờ GitHub Pages hoàn tất và mở đường dẫn GitHub Pages của repository.
+
+Lưu ý: Không đổi tên hoặc di chuyển thư mục _next, images, music. File .nojekyll cần nằm cùng cấp với index.html.
